@@ -1,0 +1,25 @@
+.country-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.visited{
+    background-color: bisque;
+    color: black;
+}
+
+
+/* ট্যাবলেট: 2 কলাম */
+@media (max-width: 900px) {
+  .country-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* মোবাইল: 1 কলাম */
+@media (max-width: 600px) {
+  .country-container {
+    grid-template-columns: 1fr;
+  }
+}
